@@ -24,3 +24,12 @@ const images = [
     alt: "Lighthouse Coast Sea",
   }
 ];
+
+const gallery = document.querySelector('.gallery');
+
+const galleryItems = images.map(({ url, alt }) => {
+  return `<li><img src="${url}" alt="${alt}" width="300"></li>`;
+}).join('');
+
+gallery.insertAdjacentHTML('beforeend', galleryItems);
+
